@@ -3,7 +3,7 @@ import { ReactNode } from 'react'
 
 export default function StoreLayout({ children }: { children: ReactNode }) {
   return (
-    <div className="main-h-screen max-[1600px] grid-row: mx-auto grid w-full">
+    <div className="grid-rows-app mx-auto min-h-screen w-full max-w-[1600px] gap-5 px-8 py-8">
       <Header />
       {children}
     </div>
